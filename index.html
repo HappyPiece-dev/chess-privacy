@@ -22,47 +22,63 @@
 <h1>Happy 3D Chess</h1>
 <nav><a href="#en">English</a><a href="#ko">한국어</a></nav>
 <section id="en" lang="en"><h2>Privacy Policy</h2>
-<p><strong>Effective date:</strong> 2026-12-13<br><strong>Developer:</strong> Happy Piece · <strong>Contact:</strong> happypiece.dev@gmail.com</p>
-<p>Happy 3D Chess ("the app", shown as Happy Chess on your home screen) lets you play chess against the computer or another person and learn the game through lessons and puzzles. It is made for all ages, including children. The app has no accounts, no ads, no analytics, no purchases and no chat. It has no internet permission, so it sends no information off your device, and the developer does not collect or store any personal data.</p>
+<p><strong>Effective date:</strong> 2026-12-15<br><strong>Developer:</strong> Happy Piece · <strong>Contact:</strong> happypiece.dev@gmail.com</p>
+<p>Happy 3D Chess ("the app", shown as Happy Chess on your home screen) lets you play chess against the computer or another person and learn the game through lessons and puzzles. It is made for all ages, including children. The app has no accounts, no ads, no analytics, no purchases and no chat. It has no internet permission, so it sends no information to the developer or over the internet (for playing with a nearby device, see section 4), and the developer does not collect or store any personal data.</p>
 <h3>1. Information stored only on your device</h3>
 <div class="scroll"><table><thead><tr><th>Information</th><th>Purpose</th><th>Leaves the device?</th></tr></thead><tbody>
-<tr><td>The game in progress and your settings (difficulty, board style, sound, vibration and so on)</td><td>Pick up where you left off</td><td>No</td></tr>
+<tr><td>The game in progress and your settings (difficulty, board style, sound, vibration and so on)</td><td>Pick up where you left off</td><td>No (in a game with a nearby device, its moves and result go to that device — see section 4)</td></tr>
 <tr><td>Lesson and puzzle progress, game rating history</td><td>Show your progress and level</td><td>No</td></tr>
 </tbody></table></div>
 <p>None of this includes information that identifies you, such as your name, contact details, location or device identifiers.</p>
 <h3>2. Backup</h3>
 <p>If you have turned on your Android device's backup, the operating system may include the information above in your Google account backup. Google handles this backup for you; the developer cannot see it.</p>
 <h3>3. Permissions</h3>
-<p>The app requests no permissions — no location, camera, microphone, contacts, storage or internet access.</p>
-<h3>4. Links that leave the app</h3>
+<p>The app asks only for the Nearby devices permission (Android's BLUETOOTH_CONNECT, plus BLUETOOTH_ADVERTISE to make a room). It asks only when you start Play with a nearby device, and uses it only to play one game of chess over Bluetooth with another device in the same place. It asks for no location, camera, microphone, contacts, storage or internet access.</p>
+<h3>4. Playing with a nearby device</h3>
+<p>When you play with a nearby device, the two devices connect to each other directly over Bluetooth, without the developer's servers or the internet.</p>
+<ul>
+<li>From the moment you make a room until you leave the nearby game (tap Leave or Play on this device, or close the app), the device announces over Bluetooth to devices nearby that a room of this app is open, the channel number used to connect, and the four-digit room number shown on screen. It goes on doing so during the game, after the game ends and while the app is in the background, and stops as soon as the game can no longer go on: the other player left, or the two devices have different games or app versions. It stops earlier if the room fails (for example, when Bluetooth is turned off). When a game comes back after the app was closed, the device that made the room opens a new room and starts announcing again when that player taps Reconnect. Like every Bluetooth announcement, it also carries the device's Bluetooth address, which Android adds (the app neither chooses nor reads it). Any Bluetooth device nearby can receive this announcement. It does not include the device's name.</li>
+<li>All that passes between the two connected devices is chess moves (when the games are brought back in line, the starting position, every move so far and how the game ended), which side each player has, requests to take back a move, draw, play again or resign and their answers, a nudge asking the other player to move, the time limit chosen for the room and each player's remaining time, a notice that a player's time has run out, a random number that tells games apart and numbers that check both boards are the same, connection checks, the version of the way the devices talk, the room number, and the reason for ending the connection. The other device's app also saves the game on that device, as in section 1.</li>
+<li>No names, messages or pictures can be sent. The app does not send the device's name.</li>
+<li>The screen where you pick a room to join is shown by Android. Android handles the Bluetooth address needed for the connection. The app does not store it; it remembers the picked device only while the app is open, to reconnect during that game. The device record the picking screen leaves behind is removed right away.</li>
+</ul>
+<h3>5. Links that leave the app</h3>
 <p>The "Open-source licenses" screen in settings lists the open-source software used in the app (such as Stockfish) with links to its license and source code. Tapping a link opens your device's web browser. The app sends no information along with it.</p>
-<h3>5. Children</h3>
-<p>The app is made to be used by children too. It collects no personal information from anyone, including children, shows no ads, and has no way to contact other users.</p>
-<h3>6. Retention and deletion</h3>
+<h3>6. Children</h3>
+<p>The app is made to be used by children too. It collects no personal information from anyone, including children, shows no ads, and has no way to send messages or pictures to other users; playing with a nearby device passes only the game information and fixed requests listed in section 4.</p>
+<h3>7. Retention and deletion</h3>
 <p>Nothing is stored on developer servers. Information on your device is removed when you uninstall the app or clear its data in the app info screen.</p>
-<h3>7. Changes</h3>
+<h3>8. Changes</h3>
 <p>Changes to this policy will be posted on this page with a new effective date.</p>
 </section>
 <section id="ko" lang="ko"><h2>개인정보 처리방침</h2>
-<p><strong>시행일:</strong> 2026-12-13<br><strong>개발자:</strong> Happy Piece · <strong>연락처:</strong> happypiece.dev@gmail.com</p>
-<p>Happy 3D Chess(이하 "앱", 홈 화면 이름 Happy Chess)는 컴퓨터나 다른 사람과 체스를 두고, 레슨과 퍼즐로 체스를 배우는 앱입니다. 어린이를 포함한 모든 연령이 쓸 수 있도록 만들었습니다. 앱에는 회원 가입, 광고, 분석 도구, 결제, 채팅이 없습니다. 앱은 인터넷 권한이 없어 어떤 정보도 기기 밖으로 보내지 않으며, 개발자는 이용자의 개인정보를 모으거나 보관하지 않습니다.</p>
+<p><strong>시행일:</strong> 2026-12-15<br><strong>개발자:</strong> Happy Piece · <strong>연락처:</strong> happypiece.dev@gmail.com</p>
+<p>Happy 3D Chess(이하 "앱", 홈 화면 이름 Happy Chess)는 컴퓨터나 다른 사람과 체스를 두고, 레슨과 퍼즐로 체스를 배우는 앱입니다. 어린이를 포함한 모든 연령이 쓸 수 있도록 만들었습니다. 앱에는 회원 가입, 광고, 분석 도구, 결제, 채팅이 없습니다. 앱은 인터넷 권한이 없어 어떤 정보도 개발자나 인터넷으로 보내지 않으며(근처 기기와 대국은 4번), 개발자는 이용자의 개인정보를 모으거나 보관하지 않습니다.</p>
 <h3>1. 기기 안에만 저장하는 정보</h3>
 <div class="scroll"><table><thead><tr><th>정보</th><th>쓰는 곳</th><th>기기 밖으로 보내는지</th></tr></thead><tbody>
-<tr><td>진행 중인 대국과 설정(난이도, 보드 모양, 소리·진동 등)</td><td>앱을 다시 열었을 때 이어 두기</td><td>보내지 않음</td></tr>
+<tr><td>진행 중인 대국과 설정(난이도, 보드 모양, 소리·진동 등)</td><td>앱을 다시 열었을 때 이어 두기</td><td>보내지 않음(근처 기기와 대국 중인 판의 수와 결과는 상대 기기로 갑니다 — 4번)</td></tr>
 <tr><td>레슨·퍼즐 진행도, 대국 등급 기록</td><td>진행 상황과 실력 표시</td><td>보내지 않음</td></tr>
 </tbody></table></div>
 <p>이 정보에는 이름, 연락처, 위치, 기기 식별자 같은 개인을 알아볼 수 있는 정보가 들어 있지 않습니다.</p>
 <h3>2. 백업</h3>
 <p>안드로이드 기기의 백업 기능을 켜 둔 경우, 운영체제가 위 1번의 정보를 이용자의 Google 계정 백업에 함께 저장할 수 있습니다. 이 백업은 Google이 이용자를 위해 처리하며, 개발자는 볼 수 없습니다.</p>
 <h3>3. 권한</h3>
-<p>앱은 위치, 카메라, 마이크, 연락처, 저장소, 인터넷 등 어떤 권한도 요청하지 않습니다.</p>
-<h3>4. 앱 밖으로 나가는 링크</h3>
+<p>앱은 ‘근처 기기’ 권한(Android의 <code>BLUETOOTH_CONNECT</code>, 방을 만들 때는 <code>BLUETOOTH_ADVERTISE</code>도)만 요청합니다. 사용자가 ‘근처 기기와 대국’을 시작할 때만 요청하며, 같은 자리에 있는 다른 기기와 블루투스로 체스 한 판을 두는 데만 씁니다. 위치, 카메라, 마이크, 연락처, 저장소, 인터넷 권한은 요청하지 않습니다.</p>
+<h3>4. 근처 기기와 대국</h3>
+<p>‘근처 기기와 대국’에서 두 기기는 블루투스로 직접 이어지며, 개발자 서버나 인터넷을 거치지 않습니다.</p>
+<ul>
+<li>방을 만든 때부터 근처 대국을 떠날 때까지(‘나가기’나 ‘이 기기에서 둘이 두기’를 누르거나 앱을 끝낼 때까지) 기기는 이 앱의 방이라는 표시, 연결에 쓰는 채널 번호, 화면에 보이는 네 자리 방 번호를 블루투스로 근처에 알립니다. 판을 두는 동안과 판이 끝난 뒤에도, 앱이 백그라운드에 있을 때도 알리며, 상대가 나갔거나 두 기기의 판이나 앱 버전이 달라 더 이어 둘 수 없게 되면 그때 멈춥니다. 방에 문제가 생기면(예: 블루투스를 끄면) 그보다 일찍 멈춥니다. 앱을 닫았다가 다시 열어 이어지는 판에서는 방을 만든 쪽이 ‘다시 연결’을 누를 때 새 방을 열고 다시 알리기 시작합니다. 모든 블루투스 알림이 그렇듯 이 알림에는 Android가 넣는 기기의 블루투스 주소도 함께 실립니다(앱은 이 주소를 고르거나 읽지 않습니다). 근처의 블루투스 기기는 누구나 이 알림을 받을 수 있습니다. 기기 이름은 넣지 않습니다.</li>
+<li>이어진 두 기기 사이에 오가는 것은 체스 수(판을 맞출 때는 시작 위치, 지금까지의 모든 수, 판이 어떻게 끝났는지), 누가 어느 색인지, 무르기·무승부·다시 두기·기권 요청과 그 답, 빨리 둬 달라는 재촉 신호, 방을 만들 때 고른 시간 제한과 각자의 남은 시간, 시간이 다 됐다는 알림, 판을 구별하는 임의 번호와 두 판이 같은지 확인하는 숫자, 연결 확인, 통신 방식의 버전, 방 번호, 연결을 끝내는 이유뿐입니다. 상대 기기의 앱도 그 판을 1번처럼 자기 기기 안에 저장합니다.</li>
+<li>이름, 글, 사진은 주고받을 수 없습니다. 앱은 기기 이름을 보내지 않습니다.</li>
+<li>참가할 방을 고르는 화면은 Android가 보여 줍니다. 연결에 필요한 블루투스 주소는 Android가 다룹니다. 앱은 주소를 저장하지 않으며, 고른 기기는 그 판에서 다시 연결할 때만 쓰려고 앱이 켜져 있는 동안만 기억합니다. 고르는 화면이 남긴 기기 연결 기록은 곧바로 지웁니다.</li>
+</ul>
+<h3>5. 앱 밖으로 나가는 링크</h3>
 <p>설정의 "오픈소스 라이선스" 화면에는 앱에 쓰인 오픈소스(예: Stockfish)의 라이선스와 소스 코드 주소가 있습니다. 이 주소를 누르면 기기의 웹 브라우저가 열립니다. 앱은 이때 아무 정보도 함께 보내지 않습니다.</p>
-<h3>5. 어린이</h3>
-<p>앱은 어린이도 쓸 수 있게 만들었습니다. 앱은 어린이를 포함한 어떤 이용자에게서도 개인정보를 모으지 않으며, 광고를 보여 주지 않고, 다른 이용자와 연락할 수 있는 기능이 없습니다.</p>
-<h3>6. 보관과 삭제</h3>
+<h3>6. 어린이</h3>
+<p>앱은 어린이도 쓸 수 있게 만들었습니다. 앱은 어린이를 포함한 어떤 이용자에게서도 개인정보를 모으지 않으며, 광고를 보여 주지 않고, 다른 이용자와 글이나 사진을 주고받는 기능이 없습니다. 근처 기기와 대국에서는 4번에 적은 대국 정보와 정해진 요청만 오갑니다.</p>
+<h3>7. 보관과 삭제</h3>
 <p>개발자 서버에는 아무것도 보관하지 않습니다. 기기 안의 정보는 앱을 지우거나 앱 정보에서 "데이터 삭제"를 누르면 지워집니다.</p>
-<h3>7. 바뀌는 경우</h3>
+<h3>8. 바뀌는 경우</h3>
 <p>이 방침이 바뀌면 이 페이지에 새 시행일과 함께 올립니다.</p>
 </section>
 </body>
